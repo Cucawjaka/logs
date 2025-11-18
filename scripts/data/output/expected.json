@@ -6,7 +6,7 @@
   "totalRequestsCount": 256,
   "responseSizeInBytes": {
     "average": 206.05,
-    "max": 3318.0,
+    "max": 3318,
     "p95": 382.0
   },
   "resources": [
@@ -49,8 +49,8 @@
   ],
   "uniqueProtocols": [
     "HTTP/1.1",
-    "HTTP/1.0",
     "HTTP/2.1",
+    "HTTP/1.0",
     "grpc"
   ]
 }
