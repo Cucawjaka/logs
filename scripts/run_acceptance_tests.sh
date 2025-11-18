@@ -4,7 +4,7 @@
 
 echo 'Running acceptance tests...'
 
-tag=$CI_PROJECT_NAME-$CI_COMMIT_SHA
+tag=${CI_PROJECT_NAME:-logs-app}-${CI_COMMIT_SHA:-local}
 echo "Building Docker image logs-app:$tag"
 docker build --target app . -q -t logs-app:$tag
 
