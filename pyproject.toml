@@ -9,6 +9,8 @@ readme = "README.md"
 [tool.poetry.dependencies]
 python = "^3.11"
 numpy = "^2.3.4"
+mypy = "^1.18.2"
+requests = "^2.32.5"
 
 
 [tool.poetry.group.dev.dependencies]
@@ -21,6 +23,7 @@ pytest-deadfixtures = "*"
 pytest-mock = "*"
 pytest-repeat = "*"
 pytest-asyncio = "*"
+pytest-regressions = "^2.8.3"
 
 [build-system]
 requires = ["poetry-core"]
@@ -66,6 +69,8 @@ ignore = [
     "S101", # Checks for uses of the assert keyword.
     "SLF001", # Checks for accesses on "private" class members.
     "FBT001", # Checks for the use of boolean positional arguments in function definitions, as determined by the presence of a bool type hint.
+    "INP001"
+
 ]
 "functional_tests/**.py" = [
     "S101", # Checks for uses of the assert keyword.
@@ -79,3 +84,6 @@ split-on-trailing-comma = false
 
 [tool.ruff.lint.pylint]
 max-args = 7
+
+[tool.pytest.ini_options]
+pythonpath = ["./src"]
