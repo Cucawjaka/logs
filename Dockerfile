@@ -12,7 +12,7 @@ RUN curl -sSL https://install.python-poetry.org | python -
 
 WORKDIR /app
 COPY pyproject.toml poetry.lock ./
-COPY src /app
+COPY src /app/src
 COPY scripts /app/scripts
 
 FROM build_stage AS app
