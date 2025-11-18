@@ -18,7 +18,7 @@ COPY scripts /app/scripts
 FROM build_stage AS app
 
 RUN poetry install --no-root --with main
-ENTRYPOINT ["python", "main.py"]
+ENTRYPOINT ["poetry", "run", "python", "main.py"]
 
 FROM build_stage AS tests
 
