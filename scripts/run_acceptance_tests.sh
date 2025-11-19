@@ -50,6 +50,7 @@ function verifyAllTestsPassed {
 function runTest {
  expected_exit_code="$3"
  echo "Test [№${testNumber}][$1]: $2; expected exit code: $expected_exit_code;"
+
  shift 3
  docker run --rm -v $(pwd)/scripts/data:/tmp/data logs-app:$tag "$@"
 
