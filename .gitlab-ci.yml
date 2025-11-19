@@ -57,4 +57,4 @@ Run Black Box Tests:
   extends:
     - .docker
   script:
-    - bash ./scripts/run_acceptance_tests.sh
+    - sh ./scripts/run_acceptance_tests.sh tests/cases
