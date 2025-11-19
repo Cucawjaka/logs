@@ -53,7 +53,6 @@ function runTest {
  shift 3
  docker run --rm -v $(pwd)/scripts/data:/tmp/data logs-app:$tag "$@"
 
-
  exit_code=$?
  assertExitCode $expected_exit_code $exit_code
 
