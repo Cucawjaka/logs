@@ -53,7 +53,7 @@ function runTest {
  echo "DEBUG: all args: $@"
  echo "DEBUG: args from 4: ${@:4}"
 
- docker run --rm -v $(pwd)/scripts/data:/tmp/data logs-app:$tag -- ${@:4}
+ docker run --rm -v $(pwd)/scripts/data:/tmp/data logs-app:$tag "${@:4}"
 
  exit_code=$?
  assertExitCode $3 $exit_code
